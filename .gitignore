@@ -15,3 +15,12 @@ hosts.json
 uv.lock
 
 AGENTS.md
+
+.env
+.env.*
+!.env.example
+*.safetensors
+*.ckpt
+*.log
+outputs/
+checkpoints/
